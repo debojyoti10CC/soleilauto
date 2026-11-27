@@ -7,3 +7,5 @@ dist/
 Thumbs.db
 .env.local
 *.log
+.vscode/
+.idea/
